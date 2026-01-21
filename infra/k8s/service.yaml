@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: sleepy-feynman-bcf4ff410c-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: sleepy-feynman-bcf4ff410c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
